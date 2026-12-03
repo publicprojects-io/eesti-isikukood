@@ -1,0 +1,16 @@
+.{
+    .name = .eesti_isikukood,
+    .version = "0.1.0",
+    .fingerprint = 0x75c6d0d86a1871c6, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

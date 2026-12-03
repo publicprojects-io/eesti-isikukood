@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.EestiIsikukood", "src\PublicProjects.EestiIsikukood\PublicProjects.EestiIsikukood.csproj", "{921A88B6-F23E-5B20-8649-44FECEDCE42B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.EestiIsikukood.Tests", "tests\PublicProjects.EestiIsikukood.Tests\PublicProjects.EestiIsikukood.Tests.csproj", "{1E369EB5-DC42-5F96-BABB-31992035B066}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{921A88B6-F23E-5B20-8649-44FECEDCE42B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{921A88B6-F23E-5B20-8649-44FECEDCE42B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{921A88B6-F23E-5B20-8649-44FECEDCE42B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{921A88B6-F23E-5B20-8649-44FECEDCE42B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E369EB5-DC42-5F96-BABB-31992035B066}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E369EB5-DC42-5F96-BABB-31992035B066}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E369EB5-DC42-5F96-BABB-31992035B066}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E369EB5-DC42-5F96-BABB-31992035B066}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F740E0FD-5B95-56A3-AA6C-EA6ACCE4D020}
+	EndGlobalSection
+EndGlobal
