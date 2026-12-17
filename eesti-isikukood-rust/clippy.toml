@@ -1,1 +1,1 @@
-doc-valid-idents = ["DigiD", "JShShIR", "MijnOverheid", "MyKad", "PhilHealth", ".."]
+doc-valid-idents = ["DigiD", "JShShIR", "MijnOverheid", "MyKad", "PhilHealth", "PhilID", "PhilSys", "ePhilID", ".."]
