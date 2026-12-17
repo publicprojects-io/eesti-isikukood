@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>io.publicprojects</groupId>
+  <artifactId>eesti-isikukood-with-java</artifactId>
+  <version>0.1.0</version>
+  <packaging>jar</packaging>
+
+  <name>eesti-isikukood-with-java</name>
+  <description>Validate the Personal Identification Code (IK) of Estonia: format, embedded date and check digit where published.</description>
+  <url>https://github.com/publicprojects-io/eesti-isikukood/tree/main/implementations/java</url>
+
+  <licenses>
+    <license><name>MIT</name></license>
+    <license><name>Apache-2.0</name></license>
+    <license><name>BSD-3-Clause</name></license>
+    <license><name>GPL-2.0-only</name></license>
+    <license><name>GPL-3.0-only</name></license>
+    <license><name>OGL-UK-3.0</name></license>
+    <license><name>CC-BY-SA-4.0</name></license>
+  </licenses>
+
+  <developers>
+    <developer>
+      <name>Joel Parker Henderson</name>
+      <email>joel@joelparkerhenderson.com</email>
+    </developer>
+  </developers>
+
+  <scm>
+    <url>https://github.com/publicprojects-io/eesti-isikukood/tree/main/implementations/java</url>
+    <connection>scm:git:https://github.com/publicprojects-io/eesti-isikukood.git</connection>
+  </scm>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>17</maven.compiler.release>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>5.11.0</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+        <configuration>
+          <compilerArgs>
+            <arg>-Xlint:all</arg>
+            <arg>-Werror</arg>
+          </compilerArgs>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.2.5</version>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-resources-plugin</artifactId>
+        <version>3.3.1</version>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>3.4.1</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>

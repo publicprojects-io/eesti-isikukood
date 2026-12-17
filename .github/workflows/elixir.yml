@@ -1,0 +1,23 @@
+name: elixir
+
+on:
+  push:
+    branches: [main]
+    paths: ["implementations/elixir/**", ".github/workflows/elixir.yml"]
+  pull_request:
+    paths: ["implementations/elixir/**", ".github/workflows/elixir.yml"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: implementations/elixir
+    steps:
+      - uses: actions/checkout@v4
+      - uses: erlef/setup-beam@v1
+        with:
+          otp-version: "27"
+          elixir-version: "1.18"
+      - run: mix format --check-formatted
+      - run: mix test

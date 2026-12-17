@@ -1,0 +1,25 @@
+name: typescript
+
+on:
+  push:
+    branches: [main]
+    paths: ["implementations/typescript/**", ".github/workflows/typescript.yml"]
+  pull_request:
+    paths: ["implementations/typescript/**", ".github/workflows/typescript.yml"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: implementations/typescript
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: "10"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pnpm install
+      - run: pnpm run check

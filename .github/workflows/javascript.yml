@@ -1,0 +1,24 @@
+name: javascript
+
+on:
+  push:
+    branches: [main]
+    paths: ["implementations/javascript/**", ".github/workflows/javascript.yml"]
+  pull_request:
+    paths: ["implementations/javascript/**", ".github/workflows/javascript.yml"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: implementations/javascript
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: "10"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pnpm test

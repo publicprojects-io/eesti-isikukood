@@ -1,0 +1,22 @@
+name: ruby
+
+on:
+  push:
+    branches: [main]
+    paths: ["implementations/ruby/**", ".github/workflows/ruby.yml"]
+  pull_request:
+    paths: ["implementations/ruby/**", ".github/workflows/ruby.yml"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: implementations/ruby
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - run: ruby -wc lib/**/*.rb
+      - run: rake test

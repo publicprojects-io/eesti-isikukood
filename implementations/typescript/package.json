@@ -1,0 +1,56 @@
+{
+  "name": "@publicprojects/eesti-isikukood-with-typescript",
+  "version": "0.1.0",
+  "description": "Validate the Personal Identification Code (IK) of Estonia: format, embedded date and check digit where published.",
+  "keywords": [
+    "national-identifier",
+    "identity",
+    "validation",
+    "checksum",
+    "ee"
+  ],
+  "homepage": "https://github.com/publicprojects-io/eesti-isikukood/tree/main/implementations/typescript#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/publicprojects-io/eesti-isikukood.git",
+    "directory": "implementations/typescript"
+  },
+  "license": "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0",
+  "author": "Joel Parker Henderson <joel@joelparkerhenderson.com>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "spec",
+    "README.md",
+    "LICENSE.md",
+    "LICENSES"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "check": "pnpm run typecheck && pnpm test && pnpm run build",
+    "prepublishOnly": "pnpm run check"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

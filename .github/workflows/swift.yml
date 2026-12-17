@@ -1,0 +1,19 @@
+name: swift
+
+on:
+  push:
+    branches: [main]
+    paths: ["implementations/swift/**", ".github/workflows/swift.yml"]
+  pull_request:
+    paths: ["implementations/swift/**", ".github/workflows/swift.yml"]
+
+jobs:
+  check:
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: implementations/swift
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift build --build-tests -Xswiftc -warnings-as-errors
+      - run: swift test --skip-build

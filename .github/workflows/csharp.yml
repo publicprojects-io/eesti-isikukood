@@ -1,0 +1,21 @@
+name: csharp
+
+on:
+  push:
+    branches: [main]
+    paths: ["implementations/csharp/**", ".github/workflows/csharp.yml"]
+  pull_request:
+    paths: ["implementations/csharp/**", ".github/workflows/csharp.yml"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: implementations/csharp
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - run: dotnet test -nologo

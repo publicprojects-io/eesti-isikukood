@@ -1,0 +1,22 @@
+name: php
+
+on:
+  push:
+    branches: [main]
+    paths: ["implementations/php/**", ".github/workflows/php.yml"]
+  pull_request:
+    paths: ["implementations/php/**", ".github/workflows/php.yml"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: implementations/php
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - run: composer install --no-interaction --no-progress
+      - run: composer test

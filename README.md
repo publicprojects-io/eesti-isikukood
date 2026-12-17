@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/eesti-isikukood-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/eesti-isikukood-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/eesti-isikukood-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number — Estonia](https://en.wikipedia.org/wiki/National_identification_number#Estonia)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`eesti-isikukood-c`](eesti-isikukood-c/) | [README](eesti-isikukood-c/README.md) | [spec](eesti-isikukood-c/spec/index.md) |
-| C++ | [`eesti-isikukood-cpp`](eesti-isikukood-cpp/) | [README](eesti-isikukood-cpp/README.md) | [spec](eesti-isikukood-cpp/spec/index.md) |
-| C# | [`eesti-isikukood-csharp`](eesti-isikukood-csharp/) | [README](eesti-isikukood-csharp/README.md) | [spec](eesti-isikukood-csharp/spec/index.md) |
-| Elixir | [`eesti-isikukood-elixir`](eesti-isikukood-elixir/) | [README](eesti-isikukood-elixir/README.md) | [spec](eesti-isikukood-elixir/spec/index.md) |
-| Go | [`eesti-isikukood-go`](eesti-isikukood-go/) | [README](eesti-isikukood-go/README.md) | [spec](eesti-isikukood-go/spec/index.md) |
-| Java | [`eesti-isikukood-java`](eesti-isikukood-java/) | [README](eesti-isikukood-java/README.md) | [spec](eesti-isikukood-java/spec/index.md) |
-| JavaScript | [`eesti-isikukood-javascript`](eesti-isikukood-javascript/) | [README](eesti-isikukood-javascript/README.md) | [spec](eesti-isikukood-javascript/spec/index.md) |
-| Kotlin | [`eesti-isikukood-kotlin`](eesti-isikukood-kotlin/) | [README](eesti-isikukood-kotlin/README.md) | [spec](eesti-isikukood-kotlin/spec/index.md) |
-| PHP | [`eesti-isikukood-php`](eesti-isikukood-php/) | [README](eesti-isikukood-php/README.md) | [spec](eesti-isikukood-php/spec/index.md) |
-| Python | [`eesti-isikukood-python`](eesti-isikukood-python/) | [README](eesti-isikukood-python/README.md) | [spec](eesti-isikukood-python/spec/index.md) |
-| Ruby | [`eesti-isikukood-ruby`](eesti-isikukood-ruby/) | [README](eesti-isikukood-ruby/README.md) | [spec](eesti-isikukood-ruby/spec/index.md) |
-| Rust | [`eesti-isikukood-rust`](eesti-isikukood-rust/) | [README](eesti-isikukood-rust/README.md) | [spec](eesti-isikukood-rust/spec/index.md) |
-| Swift | [`eesti-isikukood-swift`](eesti-isikukood-swift/) | [README](eesti-isikukood-swift/README.md) | [spec](eesti-isikukood-swift/spec/index.md) |
-| TypeScript | [`eesti-isikukood-typescript`](eesti-isikukood-typescript/) | [README](eesti-isikukood-typescript/README.md) | [spec](eesti-isikukood-typescript/spec/index.md) |
-| Zig | [`eesti-isikukood-zig`](eesti-isikukood-zig/) | [README](eesti-isikukood-zig/README.md) | [spec](eesti-isikukood-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/eesti-isikukood`](https://github.com/publicprojects-io/eesti-isikukood),
+administered by the `publicprojects-io/eesti-isikukood-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

@@ -1,0 +1,35 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "eesti-isikukood"
+crate = "eesti-isikukood"
+owner_team = "publicprojects-io/eesti-isikukood-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["37605030299", "ok"],
+    ["37605030298", "checksum"],
+    ["07605030299", "structure"],
+    ["97605030299", "structure"],
+    ["37613030299", "date"],
+    ["3760503029", "length"],
+    ["3760503029x", "characters"],
+]
+
+[country]
+name = "Eesti"
+name_en = "Estonia"
+iso = "EE"
+
+[identifier]
+name = "Isikukood (IK)"
+name_en = "Personal Identification Code (IK)"
+reference_title = "National identification number — Estonia"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number#Estonia"
+description = "Eleven digits in the form GYYMMDDSSSC: G encodes sex and century of birth (1–2 for the 19th century, 3–4 for the 20th, 5–6 for the 21st, with odd numbers male and even female); YYMMDD is the date of birth; SSS is a serial number; and C is a Modulus-11 check digit."
+where_found = "Estonian ID card (ID-kaart), passport, residence permit, driving licence, and digital signing services such as Smart-ID and Mobiil-ID."
+format = "11 digits in the form GYYMMDDSSSC: G is sex and century (odd male, even female; 1-2 19th c., 3-4 20th c., 5-6 21st c.), SSS distinguishes persons born the same day, C is a checksum."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateEestiIsikukood"

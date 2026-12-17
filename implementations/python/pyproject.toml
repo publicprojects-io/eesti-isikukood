@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "publicprojects-eesti-isikukood"
+version = "0.1.0"
+description = "Validate the Personal Identification Code (IK) of Estonia: format, embedded date and check digit where published."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR OGL-UK-3.0 OR CC-BY-SA-4.0"
+license-files = ["LICENSE.md", "LICENSES/**/*"]
+authors = [{ name = "Joel Parker Henderson", email = "joel@joelparkerhenderson.com" }]
+keywords = ["national identifier", "validation", "check digit", "EE"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/publicprojects-io/eesti-isikukood"
+Homepage = "https://github.com/publicprojects-io/eesti-isikukood/tree/main/implementations/python"
+Specification = "https://github.com/publicprojects-io/eesti-isikukood/blob/main/implementations/python/spec/index.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/publicprojects_eesti_isikukood"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = ["--strict-markers", "--strict-config"]
+filterwarnings = ["error"]
+
+[tool.mypy]
+strict = true
+mypy_path = "src"
+files = ["src", "tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "N", "RUF", "PIE", "C4"]
+# Docstrings and comments quote native names and typography (en dashes, Turkish dotless i).
+ignore = ["RUF002", "RUF003"]
