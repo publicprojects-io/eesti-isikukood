@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(eesti_isikukood
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Identification Code (IK) of Estonia"
   HOMEPAGE_URL "https://github.com/publicprojects-io/eesti-isikukood/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-eesti-isikukood = "0.1.0"
+eesti-isikukood = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Identification Code (IK) (Estonia)"
 identifier: eesti-isikukood
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Identification Code (IK) — Isikukood (IK) |
 | Country | Estonia (Eesti), ISO 3166 code `EE` |
 | Slug | `eesti-isikukood` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`eesti-isikukood`](https://github.com/publicprojects-io/eesti-isikukood/tree/main/implementations/rust) (Rust) |
 

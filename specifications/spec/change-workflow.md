@@ -1,7 +1,7 @@
 ---
 title: "Change workflow: Personal Identification Code (IK) (Estonia)"
 identifier: eesti-isikukood
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -23,14 +23,14 @@ here, and every implementation follows in the same change.
    sibling implementation listed in the [README](../README.md#implementations).
 5. **Verify.** Every implementation passes every vector, and the differential test shows that
    every implementation gives the Rust result for every generated input.
-6. **Release.** Bump the version (currently 0.1.0) of the specification and of every
+6. **Release.** Bump the version (currently 0.1.1) of the specification and of every
    implementation together: a patch for clarifications, a minor version for new optional
    operations, a major version for any change of result.
 
 ## Where the sources are
 
 These documents are generated. Edit the generator, not the generated files: the metadata and
-the validator are in the Rust generator (`generator/defs/*.rs`, `generator/*.tsv`), and the
-algorithm text is in the identifier's `defs/algorithm.md`. Regenerate with
+the validator are in the identifier's `identifier.toml` and `defs/rust.rs`, and the algorithm
+text is in its `defs/algorithm.md`. Regenerate with
 `generator/specifications/generate_specifications.py` and check with
 `generator/specifications/check.sh`.

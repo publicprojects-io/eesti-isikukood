@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Identification Code (IK) (Estonia)"
 identifier: eesti-isikukood
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -228,5 +228,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `eesti-isikukood` of `generator/defs/eesti-isikukood/defs/rust.rs` in the Rust
+The reference implementation is section `eesti-isikukood` of `eesti-isikukood/defs/rust.rs` in the Rust
 generator, emitted as the crate [`eesti-isikukood`](https://github.com/publicprojects-io/eesti-isikukood/tree/main/implementations/rust).

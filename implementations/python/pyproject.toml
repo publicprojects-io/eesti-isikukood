@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "publicprojects-eesti-isikukood"
-version = "0.1.0"
+version = "0.1.1"
 description = "Validate the Personal Identification Code (IK) of Estonia: format, embedded date and check digit where published."
 readme = "README.md"
 requires-python = ">=3.10"

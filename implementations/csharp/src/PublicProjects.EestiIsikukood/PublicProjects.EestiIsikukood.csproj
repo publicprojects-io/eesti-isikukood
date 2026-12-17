@@ -15,7 +15,7 @@
     <RootNamespace>PublicProjects</RootNamespace>
 
     <PackageId>PublicProjects.EestiIsikukood</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Joel Parker Henderson</Authors>
     <Description>Validate the Personal Identification Code (IK) of Estonia: format, embedded date and check digit where published.</Description>
     <PackageTags>national-identifier;identity;validation;checksum;ee</PackageTags>
